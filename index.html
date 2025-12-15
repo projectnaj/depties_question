@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أسئلة وأجوبة البحث - معرفة واتجاهات الممرضات حول رعاية القدم السكرية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow-x: hidden;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.2em;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .qa-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-right: 5px solid #3498db;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        
+        .qa-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .question {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: start;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        
+        .question-number {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 0.9em;
+            min-width: 35px;
+            text-align: center;
+        }
+        
+        .answer {
+            margin-right: 50px;
+            color: #555;
+            line-height: 1.9;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        
+        .answer-label {
+            font-weight: bold;
+            color: #27ae60;
+            margin-left: 5px;
+        }
+
+        .en-text {
+            display: block;
+            color: #2c3e50;
+            margin-bottom: 6px;
+            font-size: 0.95em;
+        }
+
+        .ar-text {
+            display: block;
+            color: #555;
+            font-size: 1em;
+        }
+        
+        ul {
+            margin: 10px 0;
+            padding-right: 30px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .research-title {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .research-info {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        .info-value {
+            font-size: 1em;
+            line-height: 1.6;
+        }
+
+        .authors-section {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .authors-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            text-align: center;
+        }
+
+        .authors-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .authors-list li {
+            padding: 8px 12px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 5px;
+            text-align: center;
+            font-size: 0.95em;
+        }
+
+        .supervision-section {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .supervision-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+
+        .supervision-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .supervision-list li {
+            padding: 5px 0;
+            font-size: 0.95em;
+        }
+
+        /* Mobile Responsive Styles */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px 15px;
+                border-radius: 10px;
+            }
+
+            .header-section {
+                padding: 20px 15px;
+                margin-bottom: 20px;
+            }
+
+            .research-title {
+                font-size: 1.1em;
+                margin-bottom: 15px;
+            }
+
+            .research-info {
+                padding: 12px;
+                margin-bottom: 20px;
+                font-size: 0.9em;
+            }
+
+            .authors-section {
+                margin-top: 20px;
+                padding-top: 15px;
+            }
+
+            .authors-title {
+                font-size: 1em;
+                margin-bottom: 12px;
+            }
+
+            .authors-list {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 8px;
+            }
+
+            .authors-list li {
+                padding: 6px 10px;
+                font-size: 0.85em;
+            }
+
+            .supervision-section {
+                margin-top: 15px;
+                padding-top: 12px;
+            }
+
+            .supervision-title {
+                font-size: 0.95em;
+            }
+
+            .supervision-list li {
+                font-size: 0.85em;
+            }
+            
+            h1 {
+                font-size: 1.6em;
+                padding-bottom: 10px;
+                margin-bottom: 8px;
+            }
+            
+            .subtitle {
+                font-size: 0.95em;
+                margin-bottom: 20px;
+            }
+            
+            .qa-item {
+                padding: 15px;
+                margin-bottom: 20px;
+                border-right-width: 4px;
+            }
+            
+            .qa-item:hover {
+                transform: none;
+            }
+            
+            .question {
+                font-size: 1em;
+                flex-direction: column;
+                gap: 8px;
+            }
+            
+            .question-number {
+                align-self: flex-start;
+                margin-left: 0;
+                margin-bottom: 5px;
+                padding: 4px 10px;
+                font-size: 0.85em;
+            }
+            
+            .answer {
+                margin-right: 0;
+                font-size: 0.95em;
+                line-height: 1.7;
+            }
+            
+            .answer-label {
+                display: block;
+                margin-bottom: 8px;
+                font-size: 1em;
+            }
+            
+            .en-text {
+                font-size: 0.9em;
+                margin-bottom: 6px;
+            }
+            
+            .ar-text {
+                font-size: 0.95em;
+            }
+            
+            ul {
+                padding-right: 20px;
+                margin: 8px 0;
+            }
+            
+            li {
+                font-size: 0.9em;
+                margin-bottom: 6px;
+                line-height: 1.6;
+            }
+            
+            .highlight {
+                padding: 2px 4px;
+                font-size: 0.9em;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 5px;
+            }
+            
+            .container {
+                padding: 15px 10px;
+            }
+
+            .header-section {
+                padding: 15px 10px;
+                margin-bottom: 15px;
+            }
+
+            .research-title {
+                font-size: 1em;
+                margin-bottom: 12px;
+            }
+
+            .research-info {
+                padding: 10px;
+                margin-bottom: 15px;
+                font-size: 0.85em;
+            }
+
+            .authors-section {
+                margin-top: 15px;
+                padding-top: 12px;
+            }
+
+            .authors-title {
+                font-size: 0.95em;
+                margin-bottom: 10px;
+            }
+
+            .authors-list {
+                grid-template-columns: 1fr;
+                gap: 6px;
+            }
+
+            .authors-list li {
+                padding: 5px 8px;
+                font-size: 0.8em;
+            }
+
+            .supervision-section {
+                margin-top: 12px;
+                padding-top: 10px;
+            }
+
+            .supervision-title {
+                font-size: 0.9em;
+            }
+
+            .supervision-list li {
+                font-size: 0.8em;
+            }
+            
+            h1 {
+                font-size: 1.4em;
+                padding-bottom: 8px;
+            }
+            
+            .subtitle {
+                font-size: 0.85em;
+            }
+            
+            .qa-item {
+                padding: 12px;
+                margin-bottom: 15px;
+            }
+            
+            .question {
+                font-size: 0.95em;
+            }
+            
+            .question-number {
+                padding: 3px 8px;
+                font-size: 0.8em;
+            }
+            
+            .answer {
+                font-size: 0.9em;
+            }
+            
+            .en-text {
+                font-size: 0.85em;
+            }
+            
+            .ar-text {
+                font-size: 0.9em;
+            }
+            
+            ul {
+                padding-right: 15px;
+            }
+            
+            li {
+                font-size: 0.85em;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .qa-item:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-section">
+            <div class="research-title">
+                Nurses' Knowledge and Attitudes Regarding Diabetic Foot Care
+            </div>
+            
+            <div class="research-info">
+                <div class="info-label">Research Submitted to:</div>
+                <div class="info-value">Nursing College as a requirement for the Independent Study (NUR 486)</div>
+            </div>
+
+            <div class="authors-section">
+                <div class="authors-title">Prepared by:</div>
+                <ul class="authors-list">
+                    <li>Khalid Sharahili</li>
+                    <li>Mohammed Aldosari</li>
+                    <li>Khalaf Aldosari</li>
+                    <li>Ahmad Nasser</li>
+                    <li>Ali Alsabran</li>
+                    <li>Fahad Alharbi</li>
+                </ul>
+            </div>
+
+            <div class="supervision-section">
+                <div class="supervision-title">Supervision:</div>
+                <ul class="supervision-list">
+                    <li>Dr. Rawhia S. Doghum</li>
+                    <li>Dr. Heba Muhammad</li>
+                    <li>Dr. Amani Ibrahim Ezzeldin</li>
+                </ul>
+            </div>
+
+            <div class="research-info" style="margin-top: 20px; text-align: center; font-size: 0.9em; opacity: 0.9;">
+                2025
+            </div>
+        </div>
+
+        <h1>أسئلة وأجوبة البحث</h1>
+        <p class="subtitle">معرفة واتجاهات الممرضات حول رعاية القدم السكرية</p>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">1</span>
+                <span>
+                    <span class="en-text">Q1: What is the Research Title?</span>
+                    <span class="ar-text">س1: ما هو عنوان البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Nurses' Knowledge and Attitudes Regarding Diabetic Foot Care.</span>
+                <span class="ar-text">معرفة واتجاهات الممرضات حول رعاية القدم السكرية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">2</span>
+                <span>
+                    <span class="en-text">Q2: What is the aim of the research?</span>
+                    <span class="ar-text">س2: ما هو هدف البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">To assess nurses' knowledge and attitudes regarding diabetic foot care.</span>
+                <span class="ar-text">تقييم معرفة واتجاهات الممرضات حول رعاية القدم السكرية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">3</span>
+                <span>
+                    <span class="en-text">Q3: How many study samples?</span>
+                    <span class="ar-text">س3: كم عدد عينة الدراسة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">100 registered nurses.</span>
+                <span class="ar-text">100 ممرض مسجل.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">4</span>
+                <span>
+                    <span class="en-text">Q4: What is the tool?</span>
+                    <span class="ar-text">س4: ما هي الأداة المستخدمة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A self-administered questionnaire composed of three sections:</span>
+                <span class="ar-text">استبيان ذاتي يتكون من ثلاثة أقسام:</span>
+                <ul>
+                    <li><span class="en-text">Section 1: Demographic and professional information</span> <span class="ar-text">القسم الأول: المعلومات الديموغرافية والمهنية</span></li>
+                    <li><span class="en-text">Section 2: Knowledge assessment (15 items covering risk factors, ulcer characteristics, complications, and care practices)</span> <span class="ar-text">القسم الثاني: تقييم المعرفة (15 بنداً تغطي عوامل الخطر، خصائص القرحة، المضاعفات، وممارسات الرعاية)</span></li>
+                    <li><span class="en-text">Section 3: Attitude assessment (10 items rated on a 5-point Likert scale)</span> <span class="ar-text">القسم الثالث: تقييم الاتجاهات (10 بنود مقيمة على مقياس ليكرت من 5 نقاط)</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">5</span>
+                <span>
+                    <span class="en-text">Q5: What is the type of design or research?</span>
+                    <span class="ar-text">س5: ما هو نوع التصميم أو البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Descriptive cross-sectional design.</span>
+                <span class="ar-text">تصميم وصفي مقطعي.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">6</span>
+                <span>
+                    <span class="en-text">Q6: Is the research Experimental or Non-experimental Study?</span>
+                    <span class="ar-text">س6: هل البحث تجريبي أم غير تجريبي؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Non-experimental study.</span>
+                <span class="ar-text">بحث غير تجريبي.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">7</span>
+                <span>
+                    <span class="en-text">Q7: Who is the sample in your research?</span>
+                    <span class="ar-text">س7: من هم عينة البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Registered nurses who are currently working in various units of Prince Sultan Military Medical City (PSMMC) in Riyadh, Saudi Arabia, and who are involved in providing direct patient care.</span>
+                <span class="ar-text">الممرضون المسجلون الذين يعملون حالياً في وحدات مختلفة في مستشفى الأمير سلطان العسكري الطبي (PSMMC) في الرياض، المملكة العربية السعودية، والذين يشاركون في تقديم الرعاية المباشرة للمرضى.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">8</span>
+                <span>
+                    <span class="en-text">Q8: What is the sampling type?</span>
+                    <span class="ar-text">س8: ما هو نوع المعاينة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Convenience sampling.</span>
+                <span class="ar-text">المعاينة الملائمة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">9</span>
+                <span>
+                    <span class="en-text">Q9: What is the conclusion?</span>
+                    <span class="ar-text">س9: ما هي الاستنتاجات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The study revealed that nurses at PSMMC possessed generally adequate knowledge regarding diabetic foot care, with most demonstrating moderate to satisfactory understanding. However, specific knowledge gaps were identified, particularly in advanced wound management concepts. Nurses held predominantly neutral to positive attitudes toward diabetic foot care. No statistically significant associations were found between most sociodemographic variables and knowledge or attitude levels, except that direct clinical involvement in diabetic foot care and recency of relevant training were associated with higher knowledge levels.</span>
+                <span class="ar-text">أظهرت الدراسة أن الممرضات في PSMMC يمتلكن معرفة كافية بشكل عام حول رعاية القدم السكرية، حيث أظهرت معظمهن فهماً معتدلاً إلى مرضٍ. ومع ذلك، تم تحديد فجوات معرفية محددة، خاصة في مفاهيم إدارة الجروح المتقدمة. أظهرت الممرضات اتجاهات محايدة إلى إيجابية بشكل أساسي تجاه رعاية القدم السكرية. لم يتم العثور على ارتباطات ذات دلالة إحصائية بين معظم المتغيرات الديموغرافية ومستويات المعرفة أو الاتجاهات، باستثناء أن المشاركة السريرية المباشرة في رعاية القدم السكرية وحداثة التدريب ذات الصلة كانتا مرتبطتين بمستويات معرفة أعلى.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">10</span>
+                <span>
+                    <span class="en-text">Q10: What are the recommendations?</span>
+                    <span class="ar-text">س10: ما هي التوصيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Educational and Training Strategies: Implement regular, structured, and mandatory training programs on diabetic foot care, including advanced wound management and updated clinical guidelines.</span> <span class="ar-text">استراتيجيات التعليم والتدريب: تنفيذ برامج تدريبية منتظمة ومنظمة وإلزامية حول رعاية القدم السكرية، بما في ذلك إدارة الجروح المتقدمة والمبادئ التوجيهية السريرية المحدثة.</span></li>
+                    <li><span class="en-text">Clinical Practice Enhancement: Encourage greater involvement of nurses in diabetic foot care activities and establish regular interdisciplinary case discussions.</span> <span class="ar-text">تعزيز الممارسة السريرية: تشجيع مشاركة أكبر للممرضات في أنشطة رعاية القدم السكرية وإنشاء مناقشات حالات متعددة التخصصات بانتظام.</span></li>
+                    <li><span class="en-text">Supportive Organizational Measures: Develop clear institutional protocols and standardized assessment tools, and promote a clinical environment that supports positive attitudes.</span> <span class="ar-text">الإجراءات التنظيمية الداعمة: تطوير بروتوكولات مؤسسية واضحة وأدوات تقييم معيارية، وتعزيز بيئة سريرية تدعم الاتجاهات الإيجابية.</span></li>
+                    <li><span class="en-text">Patient Education and Engagement: Enhance nurses' role in patient education by providing culturally appropriate educational materials and structured teaching guidelines.</span> <span class="ar-text">تعليم المرضى والمشاركة: تعزيز دور الممرضات في تعليم المرضى من خلال توفير مواد تعليمية مناسبة ثقافياً ومبادئ توجيهية تعليمية منظمة.</span></li>
+                    <li><span class="en-text">Policy and System-Level Recommendations: Advocate for institutional policies that require periodic competency assessments in diabetic foot care as part of annual performance evaluations.</span> <span class="ar-text">التوصيات على مستوى السياسة والنظام: الدعوة لسياسات مؤسسية تتطلب تقييمات الكفاءة الدورية في رعاية القدم السكرية كجزء من التقييمات السنوية للأداء.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">11</span>
+                <span>
+                    <span class="en-text">Q11: What are the methods?</span>
+                    <span class="ar-text">س11: ما هي الطرق المستخدمة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Ethical approval was obtained from the Institutional Review Board (IRB) of PSMMC.</span> <span class="ar-text">تم الحصول على الموافقة الأخلاقية من مجلس المراجعة المؤسسية (IRB) في PSMMC.</span></li>
+                    <li><span class="en-text">Informed consent was obtained from all participating nurses after explaining the study's objectives, significance, and procedures.</span> <span class="ar-text">تم الحصول على الموافقة المستنيرة من جميع الممرضات المشاركات بعد شرح أهداف الدراسة وأهميتها وإجراءاتها.</span></li>
+                    <li><span class="en-text">A pilot study was conducted with a small sample of 10 nurses to evaluate the clarity, readability, and relevance of the questionnaire items.</span> <span class="ar-text">تم إجراء دراسة تجريبية مع عينة صغيرة من 10 ممرضات لتقييم الوضوح والقابلية للقراءة وملاءمة عناصر الاستبيان.</span></li>
+                    <li><span class="en-text">Data was collected through a structured, self-administered questionnaire during scheduled work breaks (estimated time: 15–20 minutes).</span> <span class="ar-text">تم جمع البيانات من خلال استبيان منظم ذاتي الإدارة خلال فترات الراحة المجدولة (الوقت المقدر: 15-20 دقيقة).</span></li>
+                    <li><span class="en-text">Data were analyzed using descriptive statistics (frequencies, percentages, means, standard deviations) and inferential analysis (chi-square tests) using SPSS version 26.</span> <span class="ar-text">تم تحليل البيانات باستخدام الإحصائيات الوصفية (التكرارات، النسب المئوية، المتوسطات، الانحرافات المعيارية) والتحليل الاستدلالي (اختبارات كاي تربيع) باستخدام SPSS الإصدار 26.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">12</span>
+                <span>
+                    <span class="en-text">Q12: What is the research problem?</span>
+                    <span class="ar-text">س12: ما هي مشكلة البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Despite the available evidence, recent literature reviews indicate that data on nurses' current knowledge and attitudes toward diabetic foot care remain limited, particularly in Saudi Arabia. Most previous research has focused on patients or broader groups of healthcare providers rather than exclusively on nurses. Diabetic foot complications are a major cause of morbidity and disability, and nurses play a critical role in prevention and management; however, their knowledge and attitudes remain variable and local evidence from Saudi Arabia—particularly in military hospitals—is still limited.</span>
+                <span class="ar-text">على الرغم من الأدلة المتاحة، تشير مراجعات الأدبيات الحديثة إلى أن البيانات حول معرفة واتجاهات الممرضات الحالية تجاه رعاية القدم السكرية تبقى محدودة، خاصة في المملكة العربية السعودية. ركزت معظم الأبحاث السابقة على المرضى أو مجموعات أوسع من مقدمي الرعاية الصحية بدلاً من التركيز حصرياً على الممرضات. مضاعفات القدم السكرية هي سبب رئيسي للاعتلال والعجز، وتلعب الممرضات دوراً حاسماً في الوقاية والإدارة؛ ومع ذلك، تبقى معرفتهن واتجاهاتهن متغيرة والأدلة المحلية من المملكة العربية السعودية—خاصة في المستشفيات العسكرية—ما زالت محدودة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">13</span>
+                <span>
+                    <span class="en-text">Q13: What is the methodology of the research?</span>
+                    <span class="ar-text">س13: ما هي منهجية البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A descriptive cross-sectional study was conducted among 100 registered nurses at PSMMC using convenience sampling. Data were collected using a structured, self-administered questionnaire consisting of three sections: demographic and professional data; a 15-item knowledge scale; and a 10-item attitude scale rated on a 5-point Likert scale. Data were analyzed using descriptive statistics (frequencies, percentages, means, standard deviations) and chi-square tests to explore associations between knowledge and attitude levels and nurses' characteristics, using SPSS version 26, with a significance level set at p < 0.05.</span>
+                <span class="ar-text">تم إجراء دراسة وصفية مقطعية بين 100 ممرض مسجل في PSMMC باستخدام المعاينة الملائمة. تم جمع البيانات باستخدام استبيان منظم ذاتي الإدارة يتكون من ثلاثة أقسام: البيانات الديموغرافية والمهنية؛ مقياس معرفة من 15 بنداً؛ ومقياس اتجاهات من 10 بنود مقيمة على مقياس ليكرت من 5 نقاط. تم تحليل البيانات باستخدام الإحصائيات الوصفية (التكرارات، النسب المئوية، المتوسطات، الانحرافات المعيارية) واختبارات كاي تربيع لاستكشاف الارتباطات بين مستويات المعرفة والاتجاهات وخصائص الممرضات، باستخدام SPSS الإصدار 26، مع تحديد مستوى الدلالة عند p < 0.05.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">14</span>
+                <span>
+                    <span class="en-text">Q14: Why did you select this title?</span>
+                    <span class="ar-text">س14: لماذا اخترت هذا العنوان؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Diabetic foot complications are a major cause of morbidity, disability, and lower-limb amputation among patients with diabetes. Nurses play a critical role in prevention, early detection, and management; however, their knowledge and attitudes toward diabetic foot care remain variable, and local evidence from Saudi Arabia—particularly in military hospitals—is still limited. This title reflects the need to assess nurses' knowledge and attitudes to inform the development of targeted training programs and policies that enhance the quality of care delivery and ultimately reduce diabetic foot complications.</span>
+                <span class="ar-text">مضاعفات القدم السكرية هي سبب رئيسي للاعتلال والعجز وبتر الأطراف السفلية بين مرضى السكري. تلعب الممرضات دوراً حاسماً في الوقاية والكشف المبكر والإدارة؛ ومع ذلك، تبقى معرفتهن واتجاهاتهن تجاه رعاية القدم السكرية متغيرة، والأدلة المحلية من المملكة العربية السعودية—خاصة في المستشفيات العسكرية—ما زالت محدودة. يعكس هذا العنوان الحاجة لتقييم معرفة واتجاهات الممرضات لإعلام تطوير برامج تدريبية وسياسات مستهدفة تعزز جودة تقديم الرعاية وتقلل في النهاية من مضاعفات القدم السكرية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">15</span>
+                <span>
+                    <span class="en-text">Q15: What are the research questions and how many are there?</span>
+                    <span class="ar-text">س15: ما هي أسئلة البحث وكم عددها؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">There are 2 research questions:</span>
+                <span class="ar-text">هناك سؤالان بحثيان:</span>
+                <ul>
+                    <li><span class="en-text">What was the level of nurses' knowledge and attitudes regarding diabetic foot care?</span> <span class="ar-text">ما كان مستوى معرفة واتجاهات الممرضات حول رعاية القدم السكرية؟</span></li>
+                    <li><span class="en-text">Were there significant differences in nurses' knowledge and attitudes regarding diabetic foot care based on demographic and professional variables (such as age, gender, educational level, and years of experience)?</span> <span class="ar-text">هل كانت هناك فروق ذات دلالة إحصائية في معرفة واتجاهات الممرضات حول رعاية القدم السكرية بناءً على المتغيرات الديموغرافية والمهنية (مثل العمر، الجنس، المستوى التعليمي، وسنوات الخبرة)؟</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">16</span>
+                <span>
+                    <span class="en-text">Q16: What did you use to organize the references?</span>
+                    <span class="ar-text">س16: ماذا استخدمت لتنظيم المراجع؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">EndNote software.</span>
+                <span class="ar-text">برنامج EndNote.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">17</span>
+                <span>
+                    <span class="en-text">Q17: What did you use to analyze the data?</span>
+                    <span class="ar-text">س17: ماذا استخدمت لتحليل البيانات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">SPSS software (version 26) was used to perform:</span>
+                <span class="ar-text">تم استخدام برنامج SPSS (الإصدار 26) لإجراء:</span>
+                <ul>
+                    <li><span class="en-text"><span class="highlight">Descriptive statistics:</span> frequencies, percentages, means, and standard deviations to summarize participants' demographic characteristics, knowledge scores, and attitude scores.</span> <span class="ar-text"><span class="highlight">الإحصائيات الوصفية:</span> التكرارات، النسب المئوية، المتوسطات، والانحرافات المعيارية لتلخيص الخصائص الديموغرافية للمشاركين، ودرجات المعرفة، ودرجات الاتجاهات.</span></li>
+                    <li><span class="en-text"><span class="highlight">Chi-square tests:</span> to examine associations between knowledge and attitude levels and sociodemographic and professional variables (such as age, gender, educational level, and years of experience).</span> <span class="ar-text"><span class="highlight">اختبارات كاي تربيع:</span> لفحص الارتباطات بين مستويات المعرفة والاتجاهات والمتغيرات الاجتماعية والديموغرافية والمهنية (مثل العمر، الجنس، المستوى التعليمي، وسنوات الخبرة).</span></li>
+                </ul>
+                <span class="en-text">A p-value less than 0.05 was considered statistically significant.</span>
+                <span class="ar-text">تم اعتبار قيمة p أقل من 0.05 ذات دلالة إحصائية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">18</span>
+                <span>
+                    <span class="en-text">Q18: What did you benefit from the study results?</span>
+                    <span class="ar-text">س18: ماذا استفدت من نتائج الدراسة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The study results revealed that nurses generally possessed adequate knowledge and neutral to positive attitudes toward diabetic foot care, with specific knowledge gaps identified in advanced wound management. The findings highlighted that direct clinical involvement and recent training were associated with higher knowledge levels. These results can inform the development of targeted training programs, enhance clinical practice through greater nurse involvement, and guide policy development to improve diabetic foot care quality and reduce complications.</span>
+                <span class="ar-text">كشفت نتائج الدراسة أن الممرضات يمتلكن بشكل عام معرفة كافية واتجاهات محايدة إلى إيجابية تجاه رعاية القدم السكرية، مع تحديد فجوات معرفية محددة في إدارة الجروح المتقدمة. أبرزت النتائج أن المشاركة السريرية المباشرة والتدريب الحديث كانا مرتبطين بمستويات معرفة أعلى. يمكن لهذه النتائج إعلام تطوير برامج تدريبية مستهدفة، وتعزيز الممارسة السريرية من خلال مشاركة أكبر للممرضات، وتوجيه تطوير السياسات لتحسين جودة رعاية القدم السكرية وتقليل المضاعفات.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">19</span>
+                <span>
+                    <span class="en-text">Q19: What is the meaning of reliability in research, and how was it ensured in your study?</span>
+                    <span class="ar-text">س19: ما معنى الموثوقية في البحث، وكيف تم ضمانها في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Reliability refers to the consistency and stability of a measurement tool over time and across different respondents. In this study, reliability was supported by using standardized, validated instruments (knowledge and attitude scales adapted from Sukri et al., 2020), applying a structured questionnaire format, and conducting a pilot study with 10 nurses to ensure that items were clear and consistently understood by participants.</span>
+                <span class="ar-text">الموثوقية تشير إلى الاتساق والاستقرار لأداة القياس بمرور الوقت وعبر المستجيبين المختلفين. في هذه الدراسة، تم دعم الموثوقية من خلال استخدام أدوات معيارية ومثبتة (مقاييس المعرفة والاتجاهات المكيفة من Sukri et al., 2020)، وتطبيق تنسيق استبيان منظم، وإجراء دراسة تجريبية مع 10 ممرضات لضمان أن العناصر كانت واضحة ومفهومة بشكل متسق من قبل المشاركين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">20</span>
+                <span>
+                    <span class="en-text">Q20: What is the meaning of validity, and how was it addressed in your research?</span>
+                    <span class="ar-text">س20: ما معنى الصدق، وكيف تم التعامل معه في بحثك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Validity is the extent to which a tool measures what it is intended to measure. In this study, validity was addressed by using established, validated scales (knowledge and attitude scales adapted from Sukri et al., 2020), basing the demographic section on relevant literature, and conducting a pilot study to support content and face validity. The use of standardized instruments that have been previously validated in similar contexts enhances the validity of the findings.</span>
+                <span class="ar-text">الصدق هو مدى قياس الأداة لما تهدف إلى قياسه. في هذه الدراسة، تم التعامل مع الصدق من خلال استخدام مقاييس معتمدة ومثبتة (مقاييس المعرفة والاتجاهات المكيفة من Sukri et al., 2020)، وبناء القسم الديموغرافي على الأدبيات ذات الصلة، وإجراء دراسة تجريبية لدعم صدق المحتوى والوجه. استخدام الأدوات المعيارية التي تم التحقق من صحتها سابقاً في سياقات مماثلة يعزز صدق النتائج.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">21</span>
+                <span>
+                    <span class="en-text">Q21: What is a pilot test, and why was it conducted in your study?</span>
+                    <span class="ar-text">س21: ما هي الدراسة التجريبية، ولماذا تم إجراؤها في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A pilot test is a small-scale preliminary study used to check the feasibility, clarity, and practicality of the research instruments and procedures. In this study, it was conducted with 10 nurses from PSMMC to evaluate the clarity, readability, and relevance of the questionnaire items and to make necessary modifications before full data collection.</span>
+                <span class="ar-text">الدراسة التجريبية هي دراسة أولية صغيرة النطاق تُستخدم للتحقق من جدوى ووضوح وعملية أدوات البحث والإجراءات. في هذه الدراسة، تم إجراؤها مع 10 ممرضات من PSMMC لتقييم الوضوح والقابلية للقراءة وملاءمة عناصر الاستبيان وإجراء التعديلات اللازمة قبل جمع البيانات الكاملة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">22</span>
+                <span>
+                    <span class="en-text">Q22: When is a pilot test usually conducted during the research process?</span>
+                    <span class="ar-text">س22: متى عادة ما يتم إجراء الدراسة التجريبية أثناء عملية البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A pilot test is usually conducted after developing and translating the research instruments but before the main data collection phase and the recruitment of the full study sample.</span>
+                <span class="ar-text">عادة ما يتم إجراء الدراسة التجريبية بعد تطوير وترجمة أدوات البحث ولكن قبل مرحلة جمع البيانات الرئيسية وتجنيد عينة الدراسة الكاملة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">23</span>
+                <span>
+                    <span class="en-text">Q23: What are the main steps of the research process in your study?</span>
+                    <span class="ar-text">س23: ما هي الخطوات الرئيسية لعملية البحث في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Identifying the research problem and aim related to nurses' knowledge and attitudes regarding diabetic foot care.</span> <span class="ar-text">تحديد مشكلة البحث والهدف المتعلق بمعرفة واتجاهات الممرضات حول رعاية القدم السكرية.</span></li>
+                    <li><span class="en-text">Conducting a literature review to build the theoretical background and identify gaps.</span> <span class="ar-text">إجراء مراجعة الأدبيات لبناء الخلفية النظرية وتحديد الفجوات.</span></li>
+                    <li><span class="en-text">Formulating the research questions and choosing a descriptive cross-sectional design.</span> <span class="ar-text">صياغة أسئلة البحث واختيار تصميم وصفي مقطعي.</span></li>
+                    <li><span class="en-text">Obtaining ethical approval and permissions from the IRB of PSMMC.</span> <span class="ar-text">الحصول على الموافقة الأخلاقية والأذونات من IRB في PSMMC.</span></li>
+                    <li><span class="en-text">Developing, adapting, and piloting the self-administered questionnaire.</span> <span class="ar-text">تطوير وتكييف واختبار الاستبيان الذاتي.</span></li>
+                    <li><span class="en-text">Recruiting 100 registered nurses by convenience sampling and collecting data during scheduled work breaks.</span> <span class="ar-text">تجنيد 100 ممرض مسجل بالمعاينة الملائمة وجمع البيانات خلال فترات الراحة المجدولة.</span></li>
+                    <li><span class="en-text">Analyzing data using SPSS with descriptive statistics and chi-square tests.</span> <span class="ar-text">تحليل البيانات باستخدام SPSS مع الإحصائيات الوصفية واختبارات كاي تربيع.</span></li>
+                    <li><span class="en-text">Interpreting the findings, drawing conclusions, and formulating recommendations.</span> <span class="ar-text">تفسير النتائج واستخلاص الاستنتاجات وصياغة التوصيات.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">24</span>
+                <span>
+                    <span class="en-text">Q24: How did you conduct the literature review for your research?</span>
+                    <span class="ar-text">س24: كيف قمت بإجراء مراجعة الأدبيات لبحثك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The literature review was conducted through a structured search of peer-reviewed journals, academic databases, and authoritative textbooks. Relevant studies were selected based on their relevance to diabetic foot disease, nurses' knowledge and attitudes, and diabetic foot care management. The literature was critically reviewed, summarized, and synthesized to identify gaps and support the study rationale.</span>
+                <span class="ar-text">تم إجراء مراجعة الأدبيات من خلال بحث منظم في المجلات المحكمة وقواعد البيانات الأكاديمية والكتب المدرسية الموثوقة. تم اختيار الدراسات ذات الصلة بناءً على ارتباطها بمرض القدم السكرية، ومعرفة واتجاهات الممرضات، وإدارة رعاية القدم السكرية. تم مراجعة الأدبيات بشكل نقدي وتلخيصها ودمجها لتحديد الفجوات ودعم مبرر الدراسة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">25</span>
+                <span>
+                    <span class="en-text">Q25: What sources did you use for the literature review?</span>
+                    <span class="ar-text">س25: ما هي المصادر التي استخدمتها لمراجعة الأدبيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Peer-reviewed journal articles, academic databases (such as PubMed and other scholarly databases), recent systematic reviews and meta-analyses, clinical guidelines (such as WHO and ADA standards), and authoritative medical and nursing textbooks related to diabetic foot disease, wound care, and nursing practice.</span>
+                <span class="ar-text">مقالات المجلات المحكمة، وقواعد البيانات الأكاديمية (مثل PubMed وقواعد البيانات العلمية الأخرى)، والمراجعات المنهجية والتحليلات التلوية الحديثة، والمبادئ التوجيهية السريرية (مثل معايير منظمة الصحة العالمية وADA)، والكتب المدرسية الطبية والتمريضية الموثوقة المتعلقة بمرض القدم السكرية، ورعاية الجروح، والممارسة التمريضية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">26</span>
+                <span>
+                    <span class="en-text">Q26: How did you avoid plagiarism while writing the literature review?</span>
+                    <span class="ar-text">س26: كيف تجنبت الانتحال أثناء كتابة مراجعة الأدبيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Plagiarism was avoided by paraphrasing information using original wording, properly citing all sources in the text, and organizing references using EndNote software. Similarity-checking tools were also used to ensure originality and to verify that the work did not inappropriately duplicate existing publications.</span>
+                <span class="ar-text">تم تجنب الانتحال من خلال إعادة صياغة المعلومات باستخدام صياغة أصلية، والاستشهاد بشكل صحيح بجميع المصادر في النص، وتنظيم المراجع باستخدام برنامج EndNote. كما تم استخدام أدوات فحص التشابه لضمان الأصالة والتحقق من أن العمل لا يكرر بشكل غير لائق المنشورات الموجودة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">27</span>
+                <span>
+                    <span class="en-text">Q27: How can researchers protect their work if they plan to publish their study?</span>
+                    <span class="ar-text">س27: كيف يمكن للباحثين حماية عملهم إذا كانوا يخططون لنشر دراستهم؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Researchers can protect their work by publishing in peer-reviewed journals, ensuring accurate citation and authorship, registering their research where applicable, and keeping documentation of ethical approval, raw data, and analysis procedures. Using plagiarism-detection tools and choosing reputable journals also helps safeguard intellectual property and scientific credibility.</span>
+                <span class="ar-text">يمكن للباحثين حماية عملهم من خلال النشر في المجلات المحكمة، وضمان الاستشهاد الدقيق والمؤلفية، وتسجيل بحثهم عند الاقتضاء، والاحتفاظ بوثائق الموافقة الأخلاقية والبيانات الأولية وإجراءات التحليل. كما يساعد استخدام أدوات اكتشاف الانتحال واختيار المجلات ذات السمعة الطيبة في حماية الملكية الفكرية والمصداقية العلمية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">28</span>
+                <span>
+                    <span class="en-text">Q28: What type of literature review did your study mainly rely on?</span>
+                    <span class="ar-text">س28: ما نوع مراجعة الأدبيات التي اعتمدت عليها دراستك بشكل رئيسي؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The study mainly relied on a narrative literature review to summarize, interpret, and discuss previous studies related to diabetic foot disease, nurses' knowledge and attitudes, and diabetic foot care management in adult populations.</span>
+                <span class="ar-text">اعتمدت الدراسة بشكل رئيسي على مراجعة أدبيات سردية لتلخيص وتفسير ومناقشة الدراسات السابقة المتعلقة بمرض القدم السكرية، ومعرفة واتجاهات الممرضات، وإدارة رعاية القدم السكرية في السكان البالغين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">29</span>
+                <span>
+                    <span class="en-text">Q29: Why is literature review important in research?</span>
+                    <span class="ar-text">س29: لماذا مراجعة الأدبيات مهمة في البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The literature review is important because it provides background knowledge, identifies research gaps, supports the study rationale, and guides the choice of appropriate tools and methodologies. It also ensures that the research is grounded in existing scientific evidence and avoids unnecessary duplication of previous work.</span>
+                <span class="ar-text">مراجعة الأدبيات مهمة لأنها توفر المعرفة الأساسية، وتحدد فجوات البحث، وتدعم مبرر الدراسة، وتوجه اختيار الأدوات والمنهجيات المناسبة. كما تضمن أن البحث قائم على الأدلة العلمية الموجودة وتجنب التكرار غير الضروري للعمل السابق.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">30</span>
+                <span>
+                    <span class="en-text">Q30: Why is using standardized tools important in non-experimental studies?</span>
+                    <span class="ar-text">س30: لماذا استخدام الأدوات المعيارية مهم في الدراسات غير التجريبية؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Using standardized tools in non-experimental studies is important because they have established reliability and validity, allow for accurate and consistent measurement, enable comparison with other studies, reduce measurement bias, and provide recognized cut-off scores that help interpret knowledge and attitude levels and classify participants.</span>
+                <span class="ar-text">استخدام الأدوات المعيارية في الدراسات غير التجريبية مهم لأنها تتمتع بموثوقية وصدق مثبتين، وتسمح بالقياس الدقيق والمتسق، وتمكن من المقارنة مع الدراسات الأخرى، وتقلل من التحيز في القياس، وتوفر نقاط قطع معترف بها تساعد في تفسير مستويات المعرفة والاتجاهات وتصنيف المشاركين.</span>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
